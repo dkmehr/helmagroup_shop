@@ -49,7 +49,7 @@ const ProductList = ({ cart: propCart, cartDetail: propCartDetail }) => {
   const [clearSelection, setClearSelection] = useState(false);
   const openPayment = async () => {
     // Redirect to payment page
-    window.location.href = `https://demofahaadmin.dkmehr.com/api/payment/zarin?id=${
+    window.location.href = `https://admin.helmagroup.com/api/payment/zarin?id=${
       localstorage.getUser()._id
     }`;
   };

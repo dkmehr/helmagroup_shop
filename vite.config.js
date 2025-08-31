@@ -9,8 +9,8 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       manifest: {
-        name: "پنل مدیریت فاحا",
-        short_name: "فاحا",
+        name: "پنل مدیریت حلما",
+        short_name: "حلما",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",

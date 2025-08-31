@@ -1,7 +1,7 @@
 import "./style.scss";
 import { useEffect, useState, useCallback } from "react";
-import loginImage from "@/assets/images/login.jpg";
-import logo from "@/assets/images/loginlogo.png";
+import loginImage from "@/assets/images/login-helma.jpg";
+import logo from "@/assets/images/helma-logo.png";
 //********************************************** */
 import TextField from "@mui/material/TextField";
 import Button from "@mui/material/Button";
